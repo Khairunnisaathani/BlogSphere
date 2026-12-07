@@ -102,7 +102,7 @@ Signup Page
 
 Login Page
 
-!["Login"](screenshots/login page.png)
+!["Login"](screenshots/loginpage.png)
 
 Article Page
 
