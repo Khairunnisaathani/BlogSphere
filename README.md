@@ -88,6 +88,75 @@ JWT_SECRET=your_secret_key
 
 7. Run Backend
 
+   Image Upload Functionality
+
+BlogSphere supports image uploads using Cloudinary and Multer.
+
+Technologies Used
+
+- Cloudinary – Cloud-based image storage.
+- Multer – Handles file uploads in the backend.
+- Express.js – Manages upload API routes.
+
+Installation
+
+Install the required dependencies:
+
+npm install cloudinary multer
+
+Environment Variables
+
+Add the following variables to your backend ".env" file:
+
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
+
+Never upload your actual ".env" file to GitHub.
+
+Image Upload API
+
+Endpoint:
+
+POST /api/upload
+
+Functionality:
+
+1. Accepts image files from the frontend.
+2. Multer handles the uploaded file.
+3. Cloudinary stores the image.
+4. The API returns the uploaded image URL.
+5. The image URL can be used when creating or updating blog articles.
+
+File Validation
+
+The application includes the following validation:
+
+Validation| Requirement
+Maximum file size| 5 MB
+Allowed formats| JPEG, PNG, WebP
+File type| Image files only
+Storage| Cloudinary
+
+Invalid file types and files exceeding the maximum size are rejected.
+
+Backend Implementation
+
+The upload functionality is implemented using:
+
+- Multer middleware for handling files.
+- Cloudinary configuration for image storage.
+- Express upload route for processing requests.
+- File validation for security and reliability.
+
+Features
+
+- Upload blog article images.
+- Store images in Cloudinary.
+- Validate image formats.
+- Restrict uploads to 5 MB.
+- Return image URLs to the frontend.
+
 npm run dev
 
 📸 Screenshots
